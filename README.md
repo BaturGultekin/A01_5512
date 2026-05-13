@@ -1,2 +1,2 @@
 # A01_5512
-OPIM5512 assignment repo for GitHub workflow practice and a Python boxplot using the California Housing dataset
+This repository contains my OPIM5512 Assignment 01 work. The goal of this assignment is to practice using GitHub, GitHub Desktop, branches, pull requests, and a small Python plotting workflow.
